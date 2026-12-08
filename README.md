@@ -25,9 +25,9 @@ Hey, I'm **Ayush**. I enjoy building apps, websites and games — and getting th
 <strong>⚡</strong>
 </td>
 <td align="center" width="200">
-<a href="https://github.com/tytlermayank-coder"><img src="https://github.com/tytlermayank-coder.png?size=160" width="90" alt="Mayank's profile photo" /></a><br/>
+<a href="https://github.com/tytlermayank"><img src="https://github.com/tytlermayank.png?size=160" width="90" alt="Mayank's profile photo" /></a><br/>
 <strong>MAYANK</strong><br/>
-<a href="https://github.com/tytlermayank-coder"><sub>@tytlermayank-coder</sub></a>
+<a href="https://github.com/tytlermayank"><sub>@tytlermayank</sub></a>
 </td>
 </tr>
 </table>
