@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile-header.gif" width="100%" alt="Hey, I’m Ayush. Apps, websites and games. Turning ideas into something real." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1200&color=818CF8&center=true&vCenter=true&width=600&height=55&lines=Hey%2C+I%27m+Ayush.;Apps%2C+websites+%26+games.;Turning+ideas+into+something+real." alt="Hey, I’m Ayush. Apps, websites and games. Turning ideas into something real." />
 
 </div>
 
