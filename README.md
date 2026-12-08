@@ -1,88 +1,47 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b3a,100:6366f1&height=230&section=header&text=AYUSH&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Ideas.%20Experiments.%20Things%20worth%20building.&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Ayush — Ideas. Experiments. Things worth building." /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=818CF8&center=true&vCenter=true&width=700&lines=Hey%2C+I%27m+Ayush+%E2%80%94+welcome+to+my+space;Turning+random+ideas+into+real+projects;Building+experiences%2C+not+just+screens;Better+ideas.+Better+details.+Better+stories." alt="Animated introduction" /><br/>
-<a href="https://github.com/Ayushxxy"><img src="https://img.shields.io/badge/GITHUB-Ayushxxy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: Ayushxxy" /></a>
-<a href="https://www.instagram.com/advik_dryad/"><img src="https://img.shields.io/badge/INSTAGRAM-%40advik__dryad-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @advik_dryad" /></a>
-<img src="https://komarev.com/ghpvc/?username=Ayushxxy&label=PROFILE%20VIEWS&color=6366f1&style=for-the-badge" alt="Profile views" />
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b3a,100:6366f1&height=210&section=header&text=AYUSH&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Build%20it.%20Feel%20it.%20Make%20it%20better.&descAlignY=59&descSize=16&animation=fadeIn" width="100%" alt="Ayush — Build it. Feel it. Make it better." /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=818CF8&center=true&vCenter=true&width=600&lines=Hey%2C+I%27m+Ayush.;Apps%2C+websites+%26+games+with+personality.;Always+one+more+detail+to+get+right." alt="Hey, I'm Ayush. Apps, websites and games with personality." /><br/>
+<a href="https://www.instagram.com/advik_dryad/"><img src="https://img.shields.io/badge/Instagram-%40advik__dryad-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @advik_dryad" /></a>
+ 
+<a href="https://github.com/Ayushxxy"><img src="https://img.shields.io/badge/GitHub-Ayushxxy-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: Ayushxxy" /></a>
 
 </div><br/>
-◈   THE PERSON BEHIND THE PROFILE
-text
+  01 / A LITTLE ABOUT ME
+I'm Ayush. I like the part where a random idea stops being just an idea and becomes something you can actually open, use, and share.
 
-NAME       → Ayush
-MINDSET    → Curious. Creative. Always improving.
-INTERESTS  → Apps, websites, games & ideas with personality.
-MISSION    → Make things that people actually enjoy using.
-Hey, I'm Ayush. I like taking an idea that starts as “what if?” and turning it into something real.
+I'm into apps, websites and games — especially the kind that feel good to use, not just good to look at. I care about the details: the way a screen fits, the way a button feels, and whether the whole thing makes sense to the person using it.
 
-I'm drawn to clean design, smooth experiences, creative experiments and those little details that make a project feel alive. Whether it's a website, an app or a game to play with friends, I want it to be more than just something that works — I want it to feel right.
-
-Good ideas deserve more than a place in your head.
+If something feels off, I'll keep coming back to it until it feels right.
 
 <br/>
-⚡   WHAT DRIVES ME
-<table> <tr> <td width="50%">
-◇ Create with purpose
-Ideas are exciting. Making them real is even better.
+  02 / THINGS I'VE BEEN BUILDING
+🎮 Adda
+A place to bring friends together for games, conversations and a little chaos. Made for the kind of nights where nobody wants to leave just yet.
 
-</td> <td width="50%">
-◇ Make it feel right
-The details, the flow, the personality — they matter.
+Multiplayer   Browser games   Made for friends
 
-</td> </tr> <tr> <td width="50%">
-◇ Keep experimenting
-Try something different. Break it. Learn. Build again.
+🐦‍⬛ Corvo
+An offline running companion. Track your runs, see your progress and have something to look back on after each session.
 
-</td> <td width="50%">
-◇ Build for people
-The best projects aren't just used — they're enjoyed.
+Android   Running   Offline
 
-</td> </tr> </table><br/>
-🗂️   PROJECTS IN MY UNIVERSE
-<table> <tr> <td width="50%" valign="top">
-🎮 ADDa
-A place for friends to hang out, play games and make memories — with a little chaos along the way.
-
-WEB · MULTIPLAYER · GAMES
-
-<a href="https://github.com/Ayushxxy/Adda"><img src="https://img.shields.io/badge/EXPLORE-ADDA-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Explore Adda" /></a>
-
-</td> <td width="50%" valign="top">
-🐦‍⬛ CORVO
-An offline running companion built around tracking progress and making each run feel like part of a bigger story.
-
-ANDROID · RUNNING · OFFLINE
-
-<a href="https://github.com/Ayushxxy/Corvo"><img src="https://img.shields.io/badge/EXPLORE-CORVO-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Explore Corvo" /></a>
-
-</td> </tr> </table><div align="center"> <a href="https://github.com/Ayushxxy?tab=repositories"><img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-1a1b3a?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a> </div><br/>
-🔗   THE DUO
+<br/>
+  03 / MY PERSON
 <div align="center">
-Different minds. One connection.
-<table> <tr> <td align="center" width="220"> <a href="https://github.com/Ayushxxy"><img src="https://github.com/Ayushxxy.png?size=160" width="110" alt="Ayush's GitHub avatar" /><br/><b>AYUSH</b><br/><sub>@Ayushxxy</sub></a> </td> <td align="center" width="110"> <b>⚡</b><br/><br/><b>THE DUO</b><br/><br/><b>⚡</b> </td> <td align="center" width="220"> <a href="https://github.com/tytlermayank-coder"><img src="https://github.com/tytlermayank-coder.png?size=160" width="110" alt="Mayank's GitHub avatar" /><br/><b>MAYANK</b><br/><sub>@tytlermayank-coder</sub></a> </td> </tr> </table>
-Brother from another mother. 🤝<br/>
-Two people, one bond — sharing ideas, supporting each other,<br/>
-and making the journey a lot more interesting.
+Ayush   ↔   Mayank
+My brother from another mother.
 
-<a href="https://github.com/tytlermayank-coder"><img src="https://img.shields.io/badge/MEET%20MY-BROTHER%20%26%20DUO-818cf8?style=for-the-badge&logo=github&logoColor=white" alt="Visit Mayank's GitHub profile" /></a>
+Some connections don't need the same last name.<br/>
+Mayank is my person — through the ideas, the chaos and everything in between. 🤝
+
+<a href="https://github.com/tytlermayank-coder"><img src="https://img.shields.io/badge/MEET-MAYANK-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Meet Mayank on GitHub" /></a>
 
 </div><br/>
-📊   THE DIGITAL FOOTPRINT
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Ayushxxy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=818cf8&icon_color=818cf8&text_color=c9d1d9" alt="GitHub statistics" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushxxy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=818cf8&text_color=c9d1d9" alt="Most used languages in public repositories" /><br/><img src="https://github-readme-streak-stats.herokuapp.com?user=Ayushxxy&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=818CF8&currStreakLabel=818CF8" alt="GitHub contribution streak" /></div><br/>
-📈   THE JOURNEY SO FAR
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayushxxy&bg_color=0d1117&color=818cf8&line=6366f1&point=c4b5fd&area=true&hide_border=true" width="100%" alt="GitHub activity graph" /> </div><br/>
-🎬   A LITTLE MORE ABOUT ME
-<details> <summary><b>✦ What kind of projects catch my attention?</b></summary> <br/> Projects with personality — useful apps, polished websites, creative games and ideas that make people say, “Wait, that's actually cool.” </details><details> <summary><b>✦ What matters to me when building?</b></summary> <br/> A smooth experience, thoughtful design and getting the little details right. Simple to use doesn't have to mean boring. </details><details> <summary><b>✦ What's the plan?</b></summary> <br/> Keep exploring, keep improving and keep bringing new ideas to life. One project at a time. </details><br/>
-📡   LET'S CONNECT
-<div align="center">
-Got an idea, a question, or just want to say hello?<br/>
-You know where to find me.
-
-<br/>
-<a href="https://www.instagram.com/advik_dryad/"><img src="https://img.shields.io/badge/SAY%20HELLO-INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Say hello on Instagram" /></a>
-<a href="https://github.com/Ayushxxy"><img src="https://img.shields.io/badge/FIND%20ME-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="Find me on GitHub" /></a>
+  04 / BEHIND THE SCREEN
+<details> <summary><b>What makes a project worth building?</b></summary> <br/> For me, it's when a project has a reason to exist — whether it helps someone, makes a run more memorable, or gives friends another excuse to hang out. </details><details> <summary><b>What do I care about most?</b></summary> <br/> How it feels to use. The small things add up: clean screens, smooth interactions, and details that don't get in the way. </details><details> <summary><b>And when something doesn't feel right?</b></summary> <br/> Back to the drawing board. Sometimes the last little fix is the one that makes everything click. </details><br/><div align="center">
+Have an idea, or just want to say hey?<br/>
+<a href="https://www.instagram.com/advik_dryad/">Find me on Instagram ↗</a>   ·   <a href="https://github.com/Ayushxxy?tab=repositories">Explore my projects ↗</a>
 
 <br/><br/>
 
-✦ Stay curious. Build boldly. ✦
-<sub>Made of ideas, late nights, and “just one more improvement.”</sub>
+<sub>Made with curiosity. Improved one detail at a time.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:1a1b3a,100:0d1117&height=120&section=footer" width="100%" alt="Footer" /></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:1a1b3a,100:0d1117&height=100&section=footer" width="100%" alt="" /></div>
