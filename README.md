@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b3a,100:6366f1&height=165&section=header&text=AYUSH&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" alt="Ayush" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1200&color=818CF8&center=true&vCenter=true&width=600&height=35&lines=Hey%2C+I%27m+Ayush.;Apps%2C+websites+%26+games.;Turning+ideas+into+something+real." alt="Hey, I'm Ayush. Apps, websites and games." />
+<img src="./profile-header.gif" width="100%" alt="Hey, I’m Ayush. Apps, websites and games. Turning ideas into something real." />
 
 </div>
 
